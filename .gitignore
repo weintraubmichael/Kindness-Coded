@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# build artifacts
+tsconfig.tsbuildinfo
+
+# extracted archives
+extracted/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
